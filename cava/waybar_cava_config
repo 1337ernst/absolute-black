@@ -1,0 +1,43 @@
+# @1337ernst  󰻞 : CAVA FOR WAYBAR.
+# CAVA PARA EL WAYBAR.
+
+#                               ╭──────────────────╮
+#                               |     GENERAL     |
+#                               ╰──────────────────╯
+
+[general]
+bars = 24
+framerate = 240
+autosens = 1
+sensitivity = 135
+
+#                               ╭──────────────────╮
+#                               |      INPUT      |
+#                               |      ENTRADA     |
+#                               ╰──────────────────╯
+
+[input]
+method = pipewire
+source = auto
+
+#                               ╭──────────────────╮
+#                               |      OUTPUT     |
+#                               |      SALIDA      |
+#                               ╰──────────────────╯
+
+[output]
+method = raw
+raw_target = /dev/stdout
+data_format = ascii
+ascii_max_range = 7
+bar_delimiter = 59
+
+#                               ╭──────────────────╮
+#                               |    SMOOTHING    |
+#                               |     SUAVIZADO    |
+#                               ╰──────────────────╯
+
+[smoothing]
+noise_reduction = 0.70
+monstercat = 0
+waves = 0

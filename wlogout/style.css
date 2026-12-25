@@ -1,0 +1,91 @@
+/* @1337ernst  󰻞 : Keep it simple, stupid. */
+/* Mantenlo simple y estupido. */
+
+                            /*───────────────────────────╮
+                            |           GLOBAL          |
+                            ╰───────────────────────────*/
+*{
+   color: #ffffff;
+   background-image: none;
+   -gtk-icon-effect: none;
+   outline-color: transparent;
+   box-shadow: none;
+   transition: 150ms;
+ }
+
+                            /*───────────────────────────╮
+                            |          WINDOW           |
+                            |          VENTANA           |
+                            ╰───────────────────────────*/
+
+ window {
+   background-color: rgba(0, 0, 0, 0.6);
+ }
+
+                            /*───────────────────────────╮
+                            |          BUTTONS          |
+                            |          BOTONES           |
+                            ╰───────────────────────────*/
+ 
+ /* @1337ernst  󰻞 : Font size is 0px on porpuse, so only icon shown. */
+ /* Font size 0px a proposito, asi solo se ve el icono. */
+ button {
+   font-family: "Hack Nerd Font";
+   font-weight: bold;
+   font-size: 0px;
+   color: #ffffff;
+   background-color: rgba(0, 0, 0, 0.6);
+   background-repeat: no-repeat;
+   background-position: center;
+   border-style: solid;
+   border-width: 2px;
+   border-color: rgba(0, 0, 0, 0.15);
+   border-radius: 10px;
+   box-shadow: none;
+   margin-top: 150px;
+   margin-right: 4px;
+   margin-bottom: 150px;
+   margin-left: 4px;
+ }
+
+ button:focus, button:active, button:hover {
+   border-color: #ffffff;
+   outline: none;
+   box-shadow: none;
+ }
+
+                            /*───────────────────────────╮
+                            |            ICON           |
+                            |            ICONS           |
+                            ╰───────────────────────────*/
+
+ #lock {
+   background-image: image(url("icons/lock.png"));
+   background-size: 35%;
+ }
+
+ #suspend {
+   background-image: image(url("icons/suspend.png"));
+   background-size: 35%;
+ }
+
+ #reboot {
+   background-image: image(url("icons/reboot.png"));
+   background-size: 35%;
+ }
+
+ #shutdown {
+   background-image: image(url("icons/shutdown.png"));
+   background-size: 35%;
+ }
+
+ #logout {
+   background-image: image(url("icons/logout.png"));
+   background-size: 35%;
+ }
+
+ #hibernate {
+   background-image: image(url("icons/hibernate.png"));
+   background-size: 35%;
+ }
+

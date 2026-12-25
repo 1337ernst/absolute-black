@@ -1,0 +1,17 @@
+# AUR packages. install.sh installs them if you have paru or yay.
+# Paquetes de AUR. install.sh los instala si tienes paru o yay.
+
+# Power menu, cursor and update button / Menu de apagado, cursor y boton de actualizar
+wlogout
+bibata-cursor-theme
+arch-update
+
+# Window theme / Tema de las ventanas
+flat-remix-gtk
+
+# Live wallpaper / Fondo animado
+mpvpaper
+
+# Terminal toys of the Rice buttons / Juguetes de terminal de los botones Rice
+unimatrix-git
+lavat-git

@@ -1,0 +1,52 @@
+# @1337ernst  󰻞 : Hi, you're in the main Wofi config. Here you control
+# how the main Wofi window looks. This file is located in the Wofi directory.
+# Saludo, estas en el config de Wofi principal. aqui controlas como se ve la
+# ventana del Wofi principal. Este archivo se encuentra en el directorio de Wofi.
+
+#    IMPORTANT MESSAGE IN THE WOFI CONFIG II   .
+#    MENSAJE IMPORTANTE EN EL WOFI CONFIG II   .
+
+#                               ╭──────────────────╮
+#                               |     WINDOW      |
+#                               |     VENTANA      |
+#                               ╰──────────────────╯
+
+width=440
+height=480
+location=top-left
+anchor=top
+y=5
+x=5
+dynamic_lines=true
+hide_scroll=true
+
+#                               ╭──────────────────╮
+#                               |    BEHAVIOR     |
+#                               |  COMPORTAMIENTO  |
+#                               ╰──────────────────╯
+
+show=drun
+prompt=Search...
+filter_rate=100
+insensitive=true
+no_actions=true
+term=kitty
+
+#                               ╭──────────────────╮
+#                               |      LAYOUT     |
+#                               |      DISEÑO      |
+#                               ╰──────────────────╯
+
+orientation=vertical
+halign=fill
+content_halign=fill
+
+#                               ╭──────────────────╮
+#                               |    APPEARANCE   |
+#                               |    APARIENCIA    |
+#                               ╰──────────────────╯
+
+gtk_dark=true
+allow_images=true
+allow_markup=true
+image_size=30

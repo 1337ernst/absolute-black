@@ -1,0 +1,6 @@
+[Unit]
+Description=Notify about pending pacman and AUR updates
+
+[Service]
+Type=oneshot
+ExecStart=%h/.config/swaync/scripts/update-notify.sh

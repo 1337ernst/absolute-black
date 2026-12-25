@@ -1,0 +1,7 @@
+[Unit]
+Description=Update the swaync weather card
+
+[Service]
+Type=oneshot
+ExecStart=%h/.config/swaync/scripts/weather.sh
+ExecStartPost=-/usr/bin/swaync-client --reload-config

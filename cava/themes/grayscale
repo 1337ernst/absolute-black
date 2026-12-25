@@ -1,0 +1,16 @@
+[color]
+background = 'default'
+foreground = '#ffffff'
+
+# Vertical gradient: near-white at the bottom, pure white at the peaks
+gradient = 1
+gradient_color_1 = '#e0e0e0'
+gradient_color_2 = '#e6e6e6'
+gradient_color_3 = '#ececec'
+gradient_color_4 = '#f1f1f1'
+gradient_color_5 = '#f5f5f5'
+gradient_color_6 = '#f9f9f9'
+gradient_color_7 = '#fcfcfc'
+gradient_color_8 = '#ffffff'
+
+horizontal_gradient = 0

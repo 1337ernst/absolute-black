@@ -1,0 +1,134 @@
+# Bashtop grayscale theme
+# by aristocratos
+
+# Colors: "#RRGGBB", "#BW" or "0-255 0-255 0-255". White is "#ffffff", "#ff" or "255 255 255".
+# Colores: "#RRGGBB", "#BW" o "0-255 0-255 0-255". Blanco es "#ffffff", "#ff" o "255 255 255".
+
+# Graphs and meters can be gradients: start only = solid, start + end = two colors, start + mid + end = three.
+# Graficas y medidores pueden ser degradados: solo start = color solido, start + end = dos colores, start + mid + end = tres.
+
+#                          ╭────────────────────────────╮
+#                          │           󰾆 MAIN           │
+#                          │         PRINCIPAL          │
+#                          ╰────────────────────────────╯
+
+# @1337ernst 󰻞 : Background stays "#00" (black). Text is plain white everywhere.
+# El fondo se queda en "#00" (negro). El texto es blanco en todos lados.
+theme[main_bg]="#00"
+theme[main_fg]="#ffffff"
+theme[title]="#ffffff"
+theme[hi_fg]="#ffffff"
+
+# @1337ernst 󰻞 : Inactive text is white too, so disabled stuff looks the same as normal.
+# El texto inactivo tambien es blanco, asi que lo desactivado se ve igual que lo normal.
+theme[inactive_fg]="#ffffff"
+
+#                          ╭────────────────────────────╮
+#                          │        󰾆 SELECTION         │
+#                          │         SELECCION          │
+#                          ╰────────────────────────────╯
+
+# @1337ernst 󰻞 : The row you select in the process list: dark gray background, white text.
+# La fila que seleccionas en la lista de procesos: fondo gris oscuro y texto blanco.
+theme[selected_bg]="#303030"
+theme[selected_fg]="#ffffff"
+
+#                          ╭────────────────────────────╮
+#                          │          󰾆 BOXES           │
+#                          │           CAJAS            │
+#                          ╰────────────────────────────╯
+
+# @1337ernst 󰻞 : Thin dark gray lines around every box and between sections.
+# Lineas finas gris oscuro alrededor de cada caja y entre secciones.
+theme[cpu_box]="#333333"
+theme[mem_box]="#333333"
+theme[net_box]="#333333"
+theme[proc_box]="#333333"
+theme[div_line]="#333333"
+
+#                          ╭────────────────────────────╮
+#                          │       󰾆 TEMPERATURE        │
+#                          │        TEMPERATURA         │
+#                          ╰────────────────────────────╯
+
+# @1337ernst 󰻞 : Temperatures are solid white, no color warning as it heats up.
+# Las temperaturas son blanco solido, sin color de alerta cuando se calienta.
+theme[temp_start]="#ffffff"
+theme[temp_mid]="#ffffff"
+theme[temp_end]="#ffffff"
+
+#                          ╭────────────────────────────╮
+#                          │           󰾆 CPU            │
+#                          │            CPU             │
+#                          ╰────────────────────────────╯
+
+# @1337ernst 󰻞 : Gray to white gradient, more usage means brighter.
+# Degradado de gris a blanco, entre mas uso mas brillante.
+theme[cpu_start]="#555555"
+theme[cpu_mid]="#a0a0a0"
+theme[cpu_end]="#ffffff"
+
+#                          ╭────────────────────────────╮
+#                          │          󰾆 MEMORY          │
+#                          │          MEMORIA           │
+#                          ╰────────────────────────────╯
+
+# @1337ernst 󰻞 : Free, cached, available and used meters share the same gray to white gradient.
+# Los medidores de libre, cache, disponible y usado comparten el mismo degradado de gris a blanco.
+theme[free_start]="#555555"
+theme[free_mid]="#a0a0a0"
+theme[free_end]="#ffffff"
+
+theme[cached_start]="#555555"
+theme[cached_mid]="#a0a0a0"
+theme[cached_end]="#ffffff"
+
+theme[available_start]="#555555"
+theme[available_mid]="#a0a0a0"
+theme[available_end]="#ffffff"
+
+theme[used_start]="#555555"
+theme[used_mid]="#a0a0a0"
+theme[used_end]="#ffffff"
+
+# @1337ernst 󰻞 : The empty part behind every meter, almost black.
+# La parte vacia detras de cada medidor, casi negra.
+theme[meter_bg]="#0c0c0c"
+
+#                          ╭────────────────────────────╮
+#                          │         󰾆 NETWORK          │
+#                          │            RED             │
+#                          ╰────────────────────────────╯
+
+# @1337ernst 󰻞 : Download and upload graphs, same gradient as the rest.
+# Graficas de descarga y subida, el mismo degradado que todo lo demas.
+theme[download_start]="#555555"
+theme[download_mid]="#a0a0a0"
+theme[download_end]="#ffffff"
+
+theme[upload_start]="#555555"
+theme[upload_mid]="#a0a0a0"
+theme[upload_end]="#ffffff"
+
+#                          ╭────────────────────────────╮
+#                          │        󰾆 PROCESSES         │
+#                          │          PROCESOS          │
+#                          ╰────────────────────────────╯
+
+# @1337ernst 󰻞 : Process list in solid white, plus the mini graphs and detail text.
+# Lista de procesos en blanco solido, mas las minigraficas y el texto de detalles.
+theme[proc_misc]="#ffffff"
+theme[process_start]="#ffffff"
+theme[process_mid]="#ffffff"
+theme[process_end]="#ffffff"
+
+#                          ╭────────────────────────────╮
+#                          │           󰾆 GPU            │
+#                          │            GPU             │
+#                          ╰────────────────────────────╯
+
+# @1337ernst 󰻞 : Same gray to white gradient for the GPU graph.
+# El mismo degradado de gris a blanco para la grafica de la GPU.
+theme[gpu_start]="#555555"
+theme[gpu_mid]="#a0a0a0"
+theme[gpu_end]="#ffffff"

@@ -1,0 +1,768 @@
+/*
+                           ╭────────────────────────────╮
+                           │        MONO THEME         │
+                           │         TEMA MONO          │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : White on pure black, only thin lines. Nothing else. */
+/* Blanco sobre negro puro, solo lineas finas. Nada mas. */
+
+/*
+                           ╭────────────────────────────╮
+                           │        VARIABLES          │
+                           │         VARIABLES          │
+                           ╰────────────────────────────╯
+*/
+
+
+/* @1337ernst  󰻞 : bar-h is how thick the progress and volume bars are. Play with it.*/
+/* bar-h es el grosor de las barras de progreso y volumen. Juega con el. */
+:root {
+  --bar-h: 14px;
+  --spice-button-active: #ffffff;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │        NO BORDERS         │
+                           │         SIN BORDES         │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : Kill borders and shadows on panels, cards and chips. */
+/* Fuera bordes y sombras en paneles, tarjetas y chips. */
+.Root__nav-bar,
+.Root__right-sidebar,
+.Root__globalNav,
+.Root__now-playing-bar,
+.main-nowPlayingBar-container,
+.main-card-card,
+.view-homeShortcutsGrid-shortcut,
+.main-shelf-shelf button,
+[data-encore-id="chip"] {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │     BLACK BACKGROUNDS     │
+                           │       FONDOS NEGROS        │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : Pure black on the main view, right sidebar and player bar. */
+/* Negro puro en la vista principal, la barra derecha y el reproductor. */
+.Root__main-view,
+.Root__right-sidebar,
+.Root__globalNav,
+.Root__now-playing-bar,
+.main-nowPlayingBar-container {
+  background: #000000 !important;
+  background-color: #000000 !important;
+  background-image: none !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │         MAIN VIEW         │
+                           │      VISTA PRINCIPAL       │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : Wipe every tint and gradient layer Spotify stacks on the main view. */
+/* Borra todas las capas de color y degradado que Spotify apila en la vista principal. */
+html body .Root__main-view .main-view-container,
+html body .main-view-container__scroll-node-child,
+html body .main-view-container__scroll-node-child > *,
+html body .main-view-container__scroll-node-child main {
+  background-image: none !important;
+  background-color: #000000 !important;
+}
+
+html body .Root__main-view *:not(button):not(img):not(svg):not(path):not(input),
+html body .Root__main-view *::before,
+html body .Root__main-view *::after {
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │       COVER BACKDROP      │
+                           │      FONDO DE PORTADA      │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : Hide the blurry album cover behind everything, it looks messy. */
+/* Oculta la portada borrosa que va detras de todo, se ve feo. */
+html body .Root__main-view [style*="background-image"]:not([role="row"]):not([role="row"] *),
+html body .Root__main-view [class*="backdrop"],
+html body .Root__main-view [class*="Backdrop"],
+html body .Root__main-view [class*="blur"],
+html body .Root__main-view [class*="Blur"],
+html body .Root__main-view [class*="background-image"],
+html body .Root__main-view [data-testid*="background"],
+html body .Root__main-view canvas {
+  background-image: none !important;
+  background-color: #000000 !important;
+  filter: none !important;
+  backdrop-filter: none !important;
+  opacity: 0 !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │          TOP BAR          │
+                           │       BARRA SUPERIOR       │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : Keep the sticky top bar solid, otherwise the content shows through when you scroll. */
+/* Deja solida la barra de arriba, si no se ve el contenido al hacer scroll. */
+html body .main-topBar-background,
+html body .main-topBar-container {
+  background: #000000 !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │        PLAYER BAR         │
+                           │   BARRA DEL REPRODUCTOR    │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : Give it a minimum height so the controls don't look squished. */
+/* Le doy una altura minima para que los controles no se vean aplastados. */
+.Root__now-playing-bar {
+  min-height: 90px !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │    PROGRESS AND VOLUME    │
+                           │     PROGRESO Y VOLUMEN     │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : Fat progress and volume bars. Change --bar-h if they feel too thick or thin. */
+/* Barras de progreso y volumen gorditas. Cambia --bar-h si se ven muy gruesas o muy finas. */
+
+/* @1337ernst  󰻞 : Wrappers: Spotify sets a fixed height, so we override it. */
+/* Contenedores: Spotify les pone una altura fija, asi que la pisamos. */
+html body .playback-progressbar,
+html body .playback-progressbar-container,
+html body [data-testid="playback-progressbar"],
+html body .main-nowPlayingBar-volumeBar,
+html body .volume-bar {
+  height: var(--bar-h) !important;
+  min-height: var(--bar-h) !important;
+  display: flex !important;
+  align-items: center !important;
+  overflow: visible !important;
+}
+
+/* @1337ernst  󰻞 : The bar itself, for both progress and volume. */
+/* La barra en si, tanto la de progreso como la de volumen. */
+html body .progress-bar,
+html body .main-nowPlayingBar-container .progress-bar,
+html body .Root__now-playing-bar .progress-bar,
+html body [data-testid="progress-bar"] {
+  --progress-bar-height: var(--bar-h) !important;
+  --progress-bar-radius: 999px !important;
+  --progress-bar-active-color: #ffffff !important;
+  --progress-bar-color: #ffffff !important;
+  height: var(--bar-h) !important;
+  min-height: var(--bar-h) !important;
+  width: 100% !important;
+}
+
+/* @1337ernst  󰻞 : The track, the dark part behind the fill. */
+/* La pista, la parte oscura que queda detras del relleno. */
+html body .x-progressBar-progressBarBg {
+  height: var(--bar-h) !important;
+  min-height: var(--bar-h) !important;
+  border-radius: 999px !important;
+  background: #333333 !important;
+  background-image: none !important;
+  overflow: hidden !important;
+}
+
+/* @1337ernst  󰻞 : Clip the fill so the left end gets rounded too, not just the right. */
+/* Recortamos el relleno para que el lado izquierdo tambien quede redondo. */
+html body .x-progressBar-sliderArea {
+  height: var(--bar-h) !important;
+  min-height: var(--bar-h) !important;
+  border-radius: 999px !important;
+  overflow: hidden !important;
+}
+
+/* @1337ernst  󰻞 : The fill, the white part that moves. */
+/* El relleno, la parte blanca que avanza. */
+html body .x-progressBar-fillColor {
+  height: 100% !important;
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border-radius: 999px !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* @1337ernst  󰻞 : Hide the little knob on the slider, we don't need it. */
+/* Escondemos la perillita del slider, no hace falta. */
+html body [class*="progress-bar__slider"],
+html body .x-progressBar-sliderArea > button {
+  display: none !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │        PLAYING ICON       │
+                           │    ICONO DE REPRODUCCION   │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : The little animated bars that show what's playing, turned white. */
+/* Las barritas animadas que muestran que suena, en blanco. */
+html body img[src*="equaliser"],
+html body [class*="playingIcon"],
+html body [class*="playing-icon"] {
+  filter: brightness(0) invert(1) !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │         SCROLLBARS        │
+                           │  BARRAS DE DESPLAZAMIENTO  │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : Thin scrollbars: black track, gray thumb, white when you hover. */
+/* Barras delgadas: pista negra, barra gris y blanca al pasar el mouse. */
+::-webkit-scrollbar {
+  width: 6px !important;
+  height: 6px !important;
+}
+::-webkit-scrollbar-track {
+  background: #000000 !important;
+}
+::-webkit-scrollbar-thumb {
+  background: #555555 !important;
+  border-radius: 999px !important;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ffffff !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │         CONNECT BAR       │
+                           │        BARRA CONNECT       │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : The "Listening on ..." bar: black with white text. */
+/* La barra de "Escuchando en ...": negra con texto blanco. */
+html body .main-connectBar-connectBar,
+html body [class*="connectBar"],
+html body [data-testid="connect-bar"],
+html body .connect-bar {
+  background: #000000 !important;
+  background-color: #000000 !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #ffffff !important;
+}
+
+html body .main-connectBar-connectBar *,
+html body [class*="connectBar"] *,
+html body [data-testid="connect-bar"] *,
+html body .connect-bar * {
+  color: #ffffff !important;
+  fill: #ffffff !important;
+  background-color: transparent !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │           LYRICS          │
+                           │           LETRAS           │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : Lyrics, both the preview and the full view: black background, white text. */
+/* Letras, tanto la vista previa como la completa: fondo negro y texto blanco. */
+html body [style*="--lyrics-color"] {
+  --lyrics-color-background: #000000 !important;
+  --lyrics-color-active: #ffffff !important;
+  --lyrics-color-inactive: rgba(255, 255, 255, 0.45) !important;
+  --lyrics-color-passed: rgba(255, 255, 255, 0.45) !important;
+  --lyrics-color-messaging: #ffffff !important;
+  background: #000000 !important;
+  background-color: #000000 !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+html body [style*="--lyrics-color"] * {
+  background-image: none !important;
+}
+
+/* @1337ernst  󰻞 : The blurry cover behind the full lyrics view, gone. */
+/* La portada borrosa detras de la vista completa de letras, fuera. */
+html body [class*="lyrics-lyrics-background"] {
+  background: #000000 !important;
+  background-image: none !important;
+}
+html body [class*="lyrics-lyrics-background"]::before,
+html body [class*="lyrics-lyrics-background"]::after {
+  display: none !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │        FORCE COLORS       │
+                           │       FORZAR COLORES       │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : Override Spotify's own color variables so it's all black and white. */
+/* Pisamos las variables de color de Spotify para que todo sea blanco y negro. */
+html body,
+html body * {
+  --background-base: #000000 !important;
+  --background-highlight: #000000 !important;
+  --background-press: #000000 !important;
+  --background-elevated-base: #000000 !important;
+  --background-elevated-highlight: #000000 !important;
+  --background-elevated-press: #000000 !important;
+  --background-tinted-base: #000000 !important;
+  --background-tinted-highlight: #000000 !important;
+  --background-tinted-press: #000000 !important;
+
+  --essential-bright-accent: #ffffff !important;
+  --essential-base: #ffffff !important;
+  --text-bright-accent: #ffffff !important;
+  --text-base: #ffffff !important;
+  --text-subdued: #ffffff !important;
+
+  --spice-main: #000000 !important;
+  --spice-sidebar: #000000 !important;
+  --spice-player: #000000 !important;
+  --spice-card: #000000 !important;
+  --spice-main-elevated: #000000 !important;
+  --spice-highlight: #000000 !important;
+  --spice-highlight-elevated: #000000 !important;
+  --spice-button: #ffffff !important;
+  --spice-button-active: #ffffff !important;
+  --spice-text: #ffffff !important;
+  --spice-subtext: #ffffff !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │        NO GRADIENTS       │
+                           │       SIN DEGRADADOS       │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : No gradients, no images, no blur anywhere in the main view. */
+/* Sin degradados, sin imagenes y sin desenfoque en toda la vista principal. */
+html body .Root__main-view,
+html body .Root__main-view *,
+html body .Root__main-view *::before,
+html body .Root__main-view *::after {
+  background-image: none !important;
+  filter: none !important;
+  backdrop-filter: none !important;
+  box-shadow: none !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │           CARDS           │
+                           │          TARJETAS          │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : Home shortcuts and every card: pure black. */
+/* Accesos de inicio y todas las tarjetas: negro puro. */
+html body .view-homeShortcutsGrid-shortcut,
+html body .main-card-card,
+html body [data-encore-id="card"],
+html body [data-testid="card"] {
+  background: #000000 !important;
+  background-color: #000000 !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │        PLAY BUTTONS       │
+                           │       BOTONES DE PLAY      │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : White circle with a black icon inside. */
+/* Circulo blanco con el icono negro adentro. */
+html body [data-testid="play-button"],
+html body button[class*="PlayButton"],
+html body [class*="playButton"],
+html body [class*="PlayButton"] {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+html body [data-testid="play-button"] svg,
+html body button[class*="PlayButton"] svg,
+html body [class*="playButton"] svg,
+html body [class*="PlayButton"] svg,
+html body [data-testid="play-button"] path {
+  fill: #000000 !important;
+  color: #000000 !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │         PLAY FIX 1        │
+                           │       ARREGLO PLAY 1       │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : Same look as above, but forced on cards and home shortcuts too. */
+/* El mismo look de arriba, pero forzado tambien en tarjetas y accesos de inicio. */
+html body .view-homeShortcutsGrid-shortcut button,
+html body .main-card-card button,
+html body .main-card-cardContainer button,
+html body [data-encore-id="card"] button,
+html body [data-testid="play-button"] {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border: none !important;
+  opacity: 1 !important;
+  color: #000000 !important;
+}
+
+html body .view-homeShortcutsGrid-shortcut button svg,
+html body .view-homeShortcutsGrid-shortcut button svg *,
+html body .main-card-card button svg,
+html body .main-card-card button svg *,
+html body .main-card-cardContainer button svg,
+html body .main-card-cardContainer button svg *,
+html body [data-encore-id="card"] button svg,
+html body [data-encore-id="card"] button svg *,
+html body [data-testid="play-button"] svg,
+html body [data-testid="play-button"] svg * {
+  fill: #000000 !important;
+  color: #000000 !important;
+  stroke: none !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │         GRAY GLOW         │
+                           │        BRILLO GRIS         │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : Get rid of that gray glow behind the home page. */
+/* Quita ese brillo gris que sale detras de la pagina de inicio. */
+html body .main-home-homeHeader,
+html body [class*="homeHeader"],
+html body [class*="HomeHeader"],
+html body .under-main-view,
+html body .main-home-content,
+html body .main-view-container,
+html body .main-view-container__scroll-node-child,
+html body .Root__main-view [style*="background-color"]:not(button):not(img),
+html body .Root__main-view [style*="--background"]:not(button):not(img) {
+  background: #000000 !important;
+  background-color: #000000 !important;
+  background-image: none !important;
+  opacity: 1 !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │         PLAY FIX 2        │
+                           │       ARREGLO PLAY 2       │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : Stronger selectors, because the global resets keep winning. */
+/* Selectores mas fuertes, porque los resets globales siguen ganando. */
+
+/* @1337ernst  󰻞 : The button: a white circle. */
+/* El boton: un circulo blanco. */
+html body .Root__main-view button[aria-label^="Play"][aria-label],
+html body .Root__main-view [data-testid="play-button"][data-testid] {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border-radius: 999px !important;
+  opacity: 1 !important;
+  color: #000000 !important;
+  box-shadow: none !important;
+}
+
+/* @1337ernst  󰻞 : Inner wrappers: transparent, so the circle shows through. */
+/* Capas internas: transparentes, para que se vea el circulo. */
+html body .Root__main-view button[aria-label^="Play"][aria-label] > span,
+html body .Root__main-view button[aria-label^="Play"][aria-label] > span > span,
+html body .Root__main-view [data-testid="play-button"][data-testid] > span {
+  background: transparent !important;
+  background-color: transparent !important;
+  color: #000000 !important;
+  opacity: 1 !important;
+}
+
+/* @1337ernst  󰻞 : The triangle: black. */
+/* El triangulo: negro. */
+html body .Root__main-view button[aria-label^="Play"][aria-label] svg,
+html body .Root__main-view button[aria-label^="Play"][aria-label] svg *,
+html body .Root__main-view [data-testid="play-button"][data-testid] svg,
+html body .Root__main-view [data-testid="play-button"][data-testid] svg * {
+  fill: #000000 !important;
+  color: #000000 !important;
+  stroke: none !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* @1337ernst  󰻞 : Pause gets the exact same look. */
+/* Pausa tiene exactamente el mismo look. */
+html body .Root__main-view button[aria-label^="Pause"][aria-label] {
+  background: #ffffff !important;
+  border-radius: 999px !important;
+  color: #000000 !important;
+}
+html body .Root__main-view button[aria-label^="Pause"][aria-label] svg,
+html body .Root__main-view button[aria-label^="Pause"][aria-label] svg * {
+  fill: #000000 !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │         PLAY FIX 3        │
+                           │       ARREGLO PLAY 3       │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : Clear the background of every inner element, one more time. */
+/* Limpiamos el fondo de todos los elementos internos, una vez mas. */
+
+/* @1337ernst  󰻞 : Inner stuff gets no background of its own. */
+/* Lo de adentro no tiene fondo propio. */
+html body .Root__main-view button[aria-label^="Play"][aria-label] *:not(svg):not(path),
+html body .Root__main-view button[aria-label^="Play"][aria-label] *::before,
+html body .Root__main-view button[aria-label^="Play"][aria-label] *::after,
+html body .Root__main-view button[aria-label^="Play"][aria-label]::before,
+html body .Root__main-view button[aria-label^="Play"][aria-label]::after {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+/* @1337ernst  󰻞 : The button: the one and only white circle. */
+/* El boton: el unico circulo blanco. */
+html body .Root__main-view button[aria-label^="Play"][aria-label] {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border-radius: 999px !important;
+  opacity: 1 !important;
+  color: #000000 !important;
+}
+
+/* @1337ernst  󰻞 : The triangle: black, no matter how Spotify draws it. */
+/* El triangulo: negro, sin importar como lo dibuje Spotify. */
+html body .Root__main-view button[aria-label^="Play"][aria-label] svg,
+html body .Root__main-view button[aria-label^="Play"][aria-label] svg *,
+html body .Root__main-view button[aria-label^="Play"][aria-label] svg path {
+  fill: #000000 !important;
+  color: #000000 !important;
+  stroke: none !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  display: inline-block !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │       PLAYLIST PAGE       │
+                           │     PAGINA DE PLAYLIST     │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : One single black canvas, header included. */
+/* Un solo lienzo negro, con el encabezado incluido. */
+
+/* @1337ernst  󰻞 : Clear every background layer. */
+/* Limpia todas las capas de fondo. */
+html body .main-view-container *:not(button):not(img):not(svg):not(path):not(input),
+html body .main-view-container *::before,
+html body .main-view-container *::after,
+html body [data-testid="playlist-page"],
+html body [data-testid="playlist-page"] *:not(button):not(img):not(svg):not(path):not(input),
+html body [class*="entityHeader"],
+html body [class*="entityHeader"] *:not(img):not(svg):not(path),
+html body [class*="actionBar"],
+html body [class*="actionBar"] *:not(button):not(svg):not(path),
+html body [class*="actionBarBackground"],
+html body [class*="trackList"],
+html body [class*="trackListHeader"] {
+  background-image: none !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  filter: none !important;
+  backdrop-filter: none !important;
+}
+
+/* @1337ernst  󰻞 : Remove the tint and gradient layers completely. */
+/* Quita las capas de color y degradado por completo. */
+html body [class*="entityHeader-background"],
+html body [class*="entityHeader-overlay"],
+html body [class*="actionBarBackground"],
+html body [class*="ActionBarBackground"],
+html body .under-main-view,
+html body .main-entityHeader-backgroundColor {
+  display: none !important;
+}
+
+/* @1337ernst  󰻞 : Solid black base underneath it all. */
+/* Base negra solida debajo de todo. */
+html body .main-view-container,
+html body .main-view-container__scroll-node-child,
+html body [data-testid="playlist-page"] {
+  background: #000000 !important;
+  background-color: #000000 !important;
+}
+
+/* @1337ernst  󰻞 : Sticky track list header: black, with a thin line under it. */
+/* Encabezado fijo de la lista: negro, con una linea fina abajo. */
+html body [class*="trackListHeader"],
+html body .main-trackList-trackListHeader {
+  background: #000000 !important;
+  background-color: #000000 !important;
+  border-bottom: 1px solid #333333 !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │           FONTS           │
+                           │           FUENTES          │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : Hack Nerd Font everywhere, in bold. */
+/* Hack Nerd Font en todos lados, en negrita. */
+html body,
+html body * {
+  --encore-body-font-stack: "Hack Nerd Font Propo", monospace !important;
+  --encore-title-font-stack: "Hack Nerd Font Propo", monospace !important;
+}
+
+html body,
+html body :where(h1, h2, h3, h4, span, p, a, button, input, div, label) {
+  font-family: "Hack Nerd Font Propo", monospace !important;
+  font-weight: 700 !important;
+}
+
+/* @1337ernst  󰻞 : Artist and album links stay in regular weight, bold was too much. */
+/* Los enlaces de artista y album quedan en peso normal, tanta negrita era demasiado. */
+html body a[href^="/artist/"],
+html body a[href^="/album/"] {
+  font-weight: 400 !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │       TRACK ROW PLAY      │
+                           │      PLAY EN CANCIONES     │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : Play button on each song row: just a white icon, no circle. */
+/* Boton de play en cada cancion: solo el icono blanco, sin circulo. */
+html body .main-trackList-trackListRow button[aria-label^="Play"],
+html body .main-trackList-trackListRow button[aria-label^="Pause"],
+html body .main-trackList-rowPlayPauseButton {
+  background: transparent !important;
+  background-color: transparent !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  color: #ffffff !important;
+}
+html body .main-trackList-trackListRow button[aria-label^="Play"] svg,
+html body .main-trackList-trackListRow button[aria-label^="Pause"] svg,
+html body .main-trackList-trackListRow button[aria-label^="Play"] svg *,
+html body .main-trackList-trackListRow button[aria-label^="Pause"] svg * {
+  fill: #ffffff !important;
+  color: #ffffff !important;
+  stroke: none !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │      HOME SHORTCUTS       │
+                           │     ACCESOS DE INICIO      │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : Play button always visible on the shortcuts, with a black icon. */
+/* Boton de play siempre visible en los accesos, con el icono negro. */
+html body .view-homeShortcutsGrid-shortcut button svg,
+html body .view-homeShortcutsGrid-shortcut button svg * {
+  fill: #000000 !important;
+  color: #000000 !important;
+  display: inline-block !important;
+}
+
+/*
+                           ╭────────────────────────────╮
+                           │       SHORTCUT HOVER      │
+                           │   ACCESOS AL PASAR MOUSE   │
+                           ╰────────────────────────────╯
+*/
+
+/* @1337ernst  󰻞 : Play button layer on shortcuts hidden until hover, Spotify's own equalizer shows underneath. */
+/* Capa del boton de play en los accesos oculta hasta pasar el mouse, debajo se ve el ecualizador propio de Spotify. */
+html body .view-homeShortcutsGrid-shortcut:not(:hover):not(:focus-within) .view-homeShortcutsGrid-trailingOverlay {
+  opacity: 0 !important;
+  transition: opacity 0.2s ease !important;
+}
+
+/* @1337ernst  󰻞 : Play button layer visible on hover or keyboard focus. */
+/* Capa del boton de play visible al pasar el mouse o con el foco del teclado. */
+html body .view-homeShortcutsGrid-shortcut:is(:hover, :focus-within) .view-homeShortcutsGrid-trailingOverlay {
+  opacity: 1 !important;
+  transition: opacity 0.2s ease !important;
+}
+
+/* @1337ernst  󰻞 : Spotify's equalizer on the playing shortcut: always visible and white. */
+/* Ecualizador de Spotify en el acceso que suena: siempre visible y en blanco. */
+html body .view-homeShortcutsGrid-shortcut .view-homeShortcutsGrid-playingEqualizer,
+html body .view-homeShortcutsGrid-shortcut .view-homeShortcutsGrid-playingEqualizer * {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+html body .view-homeShortcutsGrid-shortcut .view-homeShortcutsGrid-equaliserImage {
+  filter: brightness(0) invert(1) !important;
+}
+
+/* @1337ernst  󰻞 : Equalizer hidden on hover, so it doesn't peek around the play button. */
+/* Ecualizador oculto al pasar el mouse, para que no se asome alrededor del boton de play. */
+html body .view-homeShortcutsGrid-shortcut:is(:hover, :focus-within) .view-homeShortcutsGrid-playingEqualizer {
+  opacity: 0 !important;
+}
+
+/* @1337ernst  󰻞 : White equalizer in the main view. */
+/* Ecualizador en blanco dentro de la vista principal. */
+html body .Root__main-view img[src*="equaliser"],
+html body .Root__main-view [class*="playingIcon"],
+html body .Root__main-view [class*="playing-icon"] {
+  filter: brightness(0) invert(1) !important;
+}

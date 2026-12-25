@@ -1,0 +1,50 @@
+# @1337ernst  󰻞 : Hi, you're in the connections menu config. Here you control
+# how the connections menu window looks on "SWAYNC". This file is located in the Wofi directory.
+# Saludo, estas en el config de connections menu. aqui controlas como se ve la
+# ventana de connections menu en "SWAYNC". Este archivo se encuentra en el directorio de Wofi.
+
+#                               ╭──────────────────╮
+#                               |     WINDOW      |
+#                               |     VENTANA      |
+#                               ╰──────────────────╯
+
+width=382
+height=420
+location=top_right
+anchor=top
+y=5
+x=-9
+dynamic_lines=true
+hide_scroll=true
+
+#                               ╭──────────────────╮
+#                               |    BEHAVIOR     |
+#                               |  COMPORTAMIENTO  |
+#                               ╰──────────────────╯
+
+# @1337ernst  󰻞 : Empty prompt on purpose. I don't want any text in the search bar.
+# What about you?
+# Prompt vacio a proposito, no quiero ningun texto en la barra de busqueda y tu?
+show=dmenu
+prompt=
+filter_rate=100
+insensitive=true
+no_actions=true
+
+#                               ╭──────────────────╮
+#                               |      LAYOUT     |
+#                               |      DISEÑO      |
+#                               ╰──────────────────╯
+
+orientation=vertical
+halign=fill
+content_halign=fill
+
+#                               ╭──────────────────╮
+#                               |    APPEARANCE   |
+#                               |    APARIENCIA    |
+#                               ╰──────────────────╯
+
+gtk_dark=true
+allow_images=false
+allow_markup=true

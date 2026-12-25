@@ -1,0 +1,28 @@
+# Aliases · 1337ernst
+
+# ── Navigation ───────────────────────────────────────────
+alias dotfiles="cd $CONFIG_PATH"
+alias dev="cd ~/dev"
+alias config="cd ~/dev/config"
+alias reload="exec zsh"
+
+# ── Everyday ─────────────────────────────────────────────
+alias ls="ls --color=auto"
+alias ll="ls -lah"
+alias grep="grep --color=auto"
+
+# ── Hyprland ─────────────────────────────────────────────
+alias day="hyprctl hyprsunset identity"
+alias night="hyprctl hyprsunset temperature 4500"
+
+# ── Git ──────────────────────────────────────────────────
+alias gs="git status"
+alias ga="git add"
+alias gc="git commit -m"
+alias gp="git push"
+gl() { git log -"${1:-15}" --oneline --decorate --graph --color | cat; }   # gl = last 15, gl 30 = last 30
+
+# ── Tools ────────────────────────────────────────────────
+alias webui="source ~/.venv/openwebui/bin/activate && open-webui serve"
+alias blackhole='echo "METEOR SHOWER" | tte blackhole --blackhole-color ffffff --star-colors ffffff cccccc 888888 --final-gradient-stops 888888 ffffff --final-gradient-direction vertical'
+command -v zellij >/dev/null && alias z="zellij"

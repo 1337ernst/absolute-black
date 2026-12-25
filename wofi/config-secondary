@@ -1,0 +1,56 @@
+# @1337ernst  󰻞 : I made this config + a script because I have three monitors.
+# The main monitor opens wofi with the primary config, and the other monitors open
+# it in the center using this file.
+# If you want wofi to open in the center, keep this config.
+# If you don't, delete it and just use the primary config.
+# The script is called wofi-smart.sh, Both files are located in the wofi directory.
+  
+# Hice esta configuración + un script porque tengo tres monitores.  
+# En el monitor principal wofi se abre con la config principal, y
+# en los demás monitores se abre en el centro con este archivo.
+# Si quieres que se abra en el centro, conserva esta config.
+# Si no, elimínala y usa solo la config principal.
+# El script se llama wofi-smart.sh, ambos estan el directorio wofi.
+
+#                               ╭──────────────────╮
+#                               |     WINDOW      |
+#                               |     VENTANA      |
+#                               ╰──────────────────╯
+
+width=600
+height=400
+location=center
+anchor=center
+dynamic_lines=true
+hide_scroll=true
+
+#                               ╭──────────────────╮
+#                               |    BEHAVIOR     |
+#                               |  COMPORTAMIENTO  |
+#                               ╰──────────────────╯
+
+show=drun
+prompt=Search...
+filter_rate=100
+insensitive=true
+no_actions=true
+term=kitty
+
+#                               ╭──────────────────╮
+#                               |      LAYOUT     |
+#                               |      DISEÑO      |
+#                               ╰──────────────────╯
+
+orientation=vertical
+halign=fill
+content_halign=fill
+
+#                               ╭──────────────────╮
+#                               |    APPEARANCE   |
+#                               |    APARIENCIA    |
+#                               ╰──────────────────╯
+
+gtk_dark=true
+allow_markup=true
+allow_images=true
+image_size=40

@@ -1,0 +1,155 @@
+/* @1337ernst  󰻞  : Hi, you're in the main Wofi Style CSS.
+   Here you control the colors, fonts and shapes of the main Wofi window.
+   This file is located in the Wofi directory. */
+/* Saludo, estas en el Style CSS del Wofi principal. Aqui controlas
+   los colores, las fuentes y las formas de la ventana del Wofi principal.
+   Este archivo se encuentra en el directorio de Wofi. */
+
+                            /*───────────────────────────╮
+                            |           GLOBAL          |
+                            ╰───────────────────────────*/
+
+*{
+   font-family: "Hack Nerd Font";
+   font-weight: bold;
+   font-size: 14px;
+ }
+
+                            /*───────────────────────────╮
+                            |          WINDOW           |
+                            |          VENTANA           |
+                            ╰───────────────────────────*/
+
+ window {
+   background-color: transparent;
+   border: none;
+   border-radius: 0;
+   outline: none;
+   box-shadow: none;
+ }
+
+                            /*───────────────────────────╮
+                            |         OUTER BOX         |
+                            |       CAJA EXTERIOR        |
+                            ╰───────────────────────────*/
+
+ #outer-box {
+   background-color: rgba(10, 10, 10, 0.60);
+   border: 2px solid #000000;
+   border-radius: 12px;
+   outline: none;
+   box-shadow: none;
+ }
+
+                            /*───────────────────────────╮
+                            |          SEARCH BAR       |
+                            |      BARRA DE BUSQUEDA     |
+                            ╰───────────────────────────*/
+
+ #input {
+   background-color: rgba(0, 0, 0, 0.30);
+   border: 2px solid transparent;
+   border-radius: 12px;
+   outline: none;
+   margin-top: 12px;
+   margin-right: 12px;
+   margin-bottom: 12px;
+   margin-left: 12px;
+   padding-top: 10px;
+   padding-right: 10px;
+   padding-bottom: 10px;
+   padding-left: 10px;
+ }
+
+ #input:focus {
+   background-color: rgba(10, 10, 10, 0.60);
+   border: 2px solid rgba(0, 0, 0, 0.30);
+   outline: none;
+   box-shadow: none;
+ }
+
+                            /*───────────────────────────╮
+                            |         INNER BOX         |
+                            |       CAJA INTERIOR        |
+                            ╰───────────────────────────*/
+
+ #inner-box {
+   background-color: transparent;
+   border: none;
+   outline: none;
+   margin-top: 10px;
+   margin-right: 10px;
+   margin-bottom: 10px;
+   margin-left: 10px;
+ }
+
+                            /*───────────────────────────╮
+                            |        SCROLL AREA        |
+                            |   AREA DE DESPLAZAMIENTO   |
+                            ╰───────────────────────────*/
+
+ /* @1337ernst  󰻞 : Intentionally no "px" on margin-bottom.
+    GTK ignores this line, so no unnecessary extra space is added. */
+ /* Sin "px" en margin-bottom a proposito. GTK ignora esta linea,
+    asi no se agrega espacio innecesario. */
+ #scroll {
+   border: none;
+   outline: none;
+   margin-bottom: 20;
+   padding-top: 0px;
+   padding-right: 0px;
+   padding-bottom: 0px;
+   padding-left: 0px;
+ }
+
+                            /*───────────────────────────╮
+                            |         ENTRY TEXT        |
+                            |      TEXTO DE ENTRADA      |
+                            ╰───────────────────────────*/
+
+ #text {
+   color: #ffffff;
+   padding-top: 4px;
+   padding-right: 4px;
+   padding-bottom: 4px;
+   padding-left: 4px;
+ }
+
+                            /*───────────────────────────╮
+                            |          ENTRIES          |
+                            |          ENTRADAS          |
+                            ╰───────────────────────────*/
+
+ #entry {
+   border: none;
+   border-radius: 10px;
+   outline: none;
+   margin-top: 2px;
+   margin-right: -2px;
+   margin-bottom: 2px;
+   margin-left: -2px;
+   padding-top: 10px;
+   padding-right: 10px;
+   padding-bottom: 10px;
+   padding-left: 10px;
+ }
+
+ #entry:selected {
+   background-color: rgba(0, 0, 0, 0.30);
+   border: 2px solid #ffffff;
+   outline: none;
+ }
+
+ #entry:selected #text {
+   font-weight: 600;
+   color: #ffffff;
+ }
+
+                            /*───────────────────────────╮
+                            |           ICONS           |
+                            |           ICONOS           |
+                            ╰───────────────────────────*/
+
+ #img {
+   margin-right: 10px;
+ }

@@ -1,0 +1,785 @@
+/* @1337ernst  󰻞 : The icons used here come from the 2 pages listed below.
+   Los iconos usados provienen de las 2 páginas listadas abajo.
+   https://www.nerdfonts.com/cheat-sheet
+   https://icones.js.org/ */
+/* @1337ernst  󰻞 : SVG icons live in the swaync directory:
+   sw-icons/ title icons. */
+/* Los iconos SVG estan en el directorio swaync:
+   sw-icons/ iconos de titulos.
+
+                            /*──────────────────────────╮
+                            |          WINDOW          |
+                            |          VENTANA          |
+                            ╰──────────────────────────*/
+
+ window#notification-window {
+    background: transparent;
+ }
+
+                            /*──────────────────────────╮
+                            |       CONTROL CENTER     |
+                            |     CENTRO  DE  CONTROL   |
+                            ╰──────────────────────────*/
+
+ /* @1337ernst  󰻞 : Panel background and border.*/
+ /* Fondo y borde del panel. */
+ .control-center { 
+   background-color:rgba(16, 16, 16, 0.45);
+   border: 1.6px solid #000000;
+   border-radius: 12px;
+   box-shadow: 0 0 14px 4px rgba(0, 0, 0, 0.40);
+ }
+
+ /* @1337ernst  󰻞 : Title with its icon, Icons are loaded from the icons
+    folder next to this file.*/
+ /* Titulo con su icono, Los iconos se cargan desde
+    la carpeta de iconos junto a este archivo. */
+ .widget-label.Dashboard {
+   background-image: url("sw-icons/dashboard.svg");
+   background-size: 31px 31px;
+   background-repeat: no-repeat;
+   background-position: 4px center;
+   margin-top: 16px;
+   margin-right: 0px;
+   margin-bottom: 0px;
+   margin-left: 25px;
+   padding-top: 2px;
+   padding-right: 0px;
+   padding-bottom: 0px;
+   padding-left: 40px;
+ }
+
+ /* @1337ernst  󰻞 : Title text. */
+ /* Texto del titulo. */
+ .widget-label.Dashboard > label {
+   font-weight: bold;
+   font-size: 22px;
+   color: #ffffff;
+ }
+
+                            /*──────────────────────────╮
+                            |   POPUP NOTIFICATIONS    |
+                            | NOTIFICACIONES EMERGENTES |
+                            ╰──────────────────────────*/
+
+ /* @1337ernst  󰻞 : Floating bubbles edit only here. */
+ /* Burbujas flotantes edita solo aqui. */
+
+ /* @1337ernst  󰻞 : This wrapper is invisible, it only moves the bubble around. */
+ /* Este contenedor es invisible, solo mueve la burbuja. */
+ .notification-row {
+   background: none;
+   outline: none;
+   box-shadow: none;
+   margin: 0px;
+   margin-top: -5px;
+   margin-right: 13px;
+   padding: 0px;
+ }
+
+ .notification-row:hover,
+ .notification-row:focus,
+ .notification-row:selected {
+   background: none;
+   outline: none;
+   box-shadow: none;
+ }
+
+ .notification-content {
+   background-color: rgba(0, 0, 0, 0.30);
+   border: 2px solid #ffffff;
+   border-radius: 12px;
+   min-width: 300px;
+   min-height: 8px;
+   margin-right: 1px;
+   margin-left: 0px;
+   padding-top: 8px;
+   padding-right: 15px;
+   padding-bottom: 28px;
+   padding-left: 8px;
+   transition: border-color 150ms ease, background-color 150ms ease;
+ }
+  
+ .notification-default-action:hover .notification-content,
+ .notification-row:hover .notification-content {
+   background-color: rgba(0, 0, 0, 0.30);
+   border-color: #ffffff;
+ }
+
+ /* @1337ernst  󰻞 : Careful, this is a menubar rule but it lives here,
+    It beats the 9px margin at the bottom.*/
+ /* Ojo, esta regla es del menubar pero esta aqui,
+    Le gana al margin de 9px del final. */
+ .widget-menubar.notifications-actions {
+   margin-top: 20px;
+   margin-right: 0px;
+   margin-bottom: 0px;
+   margin-left: 11px;
+ }
+
+                            /*──────────────────────────╮
+                            |       NOTIFICATIONS      |
+                            |  PANEL DE NOTIFICACIONES  |
+                            ╰──────────────────────────*/
+
+ /* @1337ernst  󰻞 : Inside the control center edit only here. */
+ /* Dentro del panel edita solo aqui. */
+
+ .control-center .notification-row {
+   margin-top: 4px;
+   margin-right: 0px;
+   margin-bottom: 0px;
+   margin-left: 0px;
+ }
+
+ /* @1337ernst  󰻞 : The left and right margins of this bubble are set at the bottom,
+    in BUBBLES FIX./*
+ /* Los margenes izquierdo y derecho de esta burbuja se definen abajo,
+    en BUBBLES FIX. */
+ .control-center .notification-content {
+   background-color: rgba(0, 0, 0, 0.30);
+   border: 2px solid #000000;
+   border-radius: 12px;
+   min-height: 10px;
+   margin-top: 0px;
+   padding-top: 6px;
+   padding-right: 10px;
+   padding-bottom: 6px;
+   padding-left: 10px;
+ }
+
+ .control-center .notification-default-action:hover .notification-content,
+ .control-center .notification-row:hover .notification-content {
+   background-color: rgba(0, 0, 0, 0.30);
+   border-color: #ffffff;
+ }
+
+                             /*──────────────────────────╮
+                             |          CLEANUP         |
+                             |         LIMPIEZA          |
+                             ╰──────────────────────────*/
+
+ /* @1337ernst  󰻞 : Hide group headers and icons. */
+ /* Ocultar encabezados e iconos de grupo. */
+ .notification-group-header,
+ .notification-group-headers label {
+   font-size: 0px;
+   color: transparent;
+   min-width: 0px;
+   min-height: 0px;
+   margin: 0px;
+   padding: 0px;
+ }
+
+ .notification-group-icon {
+   opacity: 0;
+   min-width: 0px;
+   min-height: 0px;
+   -gtk-icon-transform: scale(0);
+ }
+
+ .notification-default-action,
+ .notification-default-action:hover,
+ .notification-default-action:focus,
+ .notification-default-action:active,
+ .control-center-list,
+ .control-center-list row,
+ .control-center-list row:hover,
+ .control-center-list row:focus,
+ .control-center-list row:selected,
+ .notification-group,
+ .notification-group:hover,
+ .notification-group:focus,
+ .notification-background,
+ .notification-background:hover,
+ .notification-background:focus,
+ .notification {
+   background: none;
+   background-color: transparent;
+   border: none;
+   outline: none;
+   box-shadow: none;
+   transition: none;
+ }
+
+ /* @1337ernst  󰻞 : Hide the main scrollbar but keep the inner one. */
+ /* Oculta la barra de scroll principal pero deja la de adentro. */
+ scrolledwindow scrollbar {
+   opacity: 0;
+ }
+
+ scrolledwindow scrolledwindow scrollbar {
+   opacity: 1;
+ }
+
+ /* @1337ernst  󰻞 : The collapse (double arrow) and close (x) buttons on each group. */
+ /* Los botones de colapsar (doble flecha) y cerrar (x) de cada grupo. */
+ .notification-group-collapse-button,
+ .notification-group-close-all-button {
+   color: #ffffff;
+   background-color: rgba(0, 0, 0, 0.30);
+   border: 2px solid #000000;
+   border-radius: 12px;
+   box-shadow: none;
+ }
+
+                            /*──────────────────────────╮
+                            |          WEATHER         |
+                            |           CLIMA           |
+                            ╰──────────────────────────*/
+
+ /* @1337ernst  󰻞 : Weather buttons row. */
+ /* Botones del clima. */
+ .widget-buttons-grid.weather {
+   font-weight: bold;
+   outline: none;
+   margin-top: -20px;
+   margin-bottom: -5px;
+   margin-left: 20px;
+ }
+
+ .widget-buttons-grid.weather flowboxchild button {
+   font-weight: bold;
+   color: #ffffff;
+   background-color: rgba(0, 0, 0, 0.35);
+   border: 2px solid rgba(0, 0, 0, 0.7);
+   border-radius: 12px;
+   min-height: 23px;
+   margin: 0px;
+ }
+
+ .widget-buttons-grid.weather flowboxchild button label {
+   font-size: 15px;
+ }
+
+ .widget-buttons-grid.weather flowboxchild button:focus {
+   outline: none;
+   box-shadow: none;
+ }
+
+ /* @1337ernst  󰻞 : The weather card is 4 labels stacked on top of each other,
+    this is the base they all share. */
+ /* La tarjeta del clima son 4 etiquetas apiladas,
+    esta es la base que comparten todas. */
+ .widget-label.weather,
+ .widget-label.weatherdesc,
+ .widget-label.weatherdays,
+ .widget-label.weathericons {
+   font-weight: bold;
+   font-size: 20px;
+   color: #ffffff;
+   background: none;
+   border-top-width: 0px;
+   border-right-width: 1px;
+   border-bottom-width:0px;
+   border-left-width: 1px;
+   border-radius: 0px;
+ }
+
+ /* @1337ernst  󰻞 : Big temperature font. */
+ /* Temperatura en fuente grande. */
+ .widget-label.weather > label {
+   font-size: 28px;
+ }
+
+ .widget-label.weathericons > label {
+   font-size: 15px;
+ }
+
+ /* @1337ernst  󰻞 : Card top. */
+ /* Parte de arriba de la tarjeta. */
+ .widget-label.weather {
+   border-top-right-radius: 16px;
+   border-top-left-radius: 16px;
+   border-bottom-right-radius: 0px;
+   border-bottom-left-radius: 0px;
+   border-top-width: 1px;
+   border-right-width: 1px;
+   border-bottom-width:0px;
+   border-left-width: 1px;
+   padding-top: 10px;
+   padding-left: 30px;
+ }
+
+ /* @1337ernst  󰻞 : Description. */
+ /* Descripcion. */
+ .widget-label.weatherdesc {
+   font-size: 16px;
+   margin-top: -22px;
+   padding-left: 40px;
+ }
+
+ /* @1337ernst  󰻞 : Days. */
+ /* Dias. */
+ .widget-label.weatherdays {
+   font-size: 13px;
+   margin-top: -25px;
+   padding-left: 40px;
+ }
+
+ /* @1337ernst  󰻞 : Icons bottom of the card.*/
+ /* Iconos parte de abajo de la tarjeta. */
+ .widget-label.weathericons {
+   font-size: 13px;
+   border-top-right-radius: 0px;
+   border-top-left-radius: 0px;
+   border-bottom-right-radius: 16px;
+   border-bottom-left-radius: 16px;
+   border-top-width: 0px;
+   border-right-width: 1px;
+   border-bottom-width:1px;
+   border-left-width: 1px;
+   margin-top: -22px;
+   padding-left: 50px;
+ }
+
+                            /*──────────────────────────╮
+                            |      SECTION LABELS      |
+                            |   SECCION DE ETIQUETAS    |
+                            ╰──────────────────────────*/
+
+ /* @1337ernst  󰻞 : One rule per label (icon, text and position), edit each one here. */
+ /* Una regla por etiqueta (icono, texto y posicion), edita cada una aqui. */
+ .widget-label.connections {
+   font-weight: bold;
+   font-size: 14px;
+   color: #ffffff;
+   background-image: url("sw-icons/connections.svg");
+   background-size: 25px 25px;
+   background-repeat: no-repeat;
+   background-position: 4px center;
+   margin: 0px;
+   margin-top: 12px;
+   margin-left: 30px;
+   padding-top: 10px;
+   padding-left: 32px;
+ }
+
+ .widget-label.QuickActions {
+   font-weight: bold;
+   font-size: 14px;
+   color: #ffffff;
+   background-image: url("sw-icons/qa.svg");
+   background-size: 25px 25px;
+   background-repeat: no-repeat;
+   background-position: 4px center;
+   margin: 0px;
+   margin-top: -15px;
+   margin-left: 30px;
+   padding-top: 10px;
+   padding-left: 32px;
+ }
+
+ .widget-label.Rice {
+   font-weight: bold;
+   font-size: 14px;
+   color: #ffffff;
+   background-image: url("sw-icons/btw.svg");
+   background-size: 30px 30px;
+   background-repeat: no-repeat;
+   background-position: 4px center;
+   margin: 0px;
+   margin-top: -15px;
+   margin-left: 28px;
+   padding-top: 10px;
+   padding-left: 34px;
+ }
+
+ .widget-label.notifications {
+   font-weight: bold;
+   font-size: 14px;
+   color: #ffffff;
+   background-image: url("sw-icons/bell.svg");
+   background-size: 30px 30px;
+   background-repeat: no-repeat;
+   background-position: 4px center;
+   margin: 0px;
+   margin-top: -15px;
+   margin-left: 28px;
+   padding-top: 10px;
+   padding-left: 34px;
+ }
+
+                            /*──────────────────────────╮
+                            |      BASE SPACING        |
+                            |    ESPACIADO DE BASE      |
+                            ╰──────────────────────────*/
+
+ #buttons-grid {
+   padding: 0px;
+ }
+
+ /* @1337ernst  󰻞 : Default vertical spacing for every menubar and button grid,
+    the rules below override it. */
+ /* Espaciado vertical por defecto de cada barra y rejilla, las reglas
+    de abajo lo pisan. */
+ .widget-menubar,
+ .widget-buttons-grid {
+   margin-top: 4px;
+   margin-bottom: 25px;
+ }
+
+ .widget-buttons-grid flowbox {
+   margin: 0px;
+ }
+
+                            /*──────────────────────────╮
+                            |          MENUBAR         |
+                            |       BARRA DE MENU       |
+                            ╰──────────────────────────*/
+
+ /* @1337ernst  󰻞 : This is the Connections row (icon buttons + dropdown). */
+ /* Esta es la fila de Connections (botones con icono + despegable). */
+ .widget-menubar,
+ .widget-menubar .linked {
+   background: none;
+   box-shadow: none;
+ }
+
+ .widget-menubar .connections-settings {
+   min-width: 0px;
+ }
+
+ .widget-menubar button label,
+ .widget-menubar togglebutton label {
+   font-size: 22px;
+   color: #ffffff;
+   margin-right: 1px;
+ }
+
+ /* @1337ernst  󰻞 : Dropdown buttons (LAN, WiFi, Bluetooth)
+    Only inside the revealer so the top icons stay as they are. */
+ /* Botones del despegable (LAN, WiFi, Bluetooth)
+    Solo dentro del revealer para no tocar los iconos de arriba. */
+ .widget-menubar revealer button {
+   border-radius: 10px;
+   min-height: 14px;
+   margin: 2px 0px;
+   padding: 2px 10px;
+ }
+
+ .widget-menubar revealer button label {
+   font-weight: bold;
+   font-size: 18px;
+   margin-top: -1px;
+ }
+
+ /* @1337ernst  󰻞 : Look of the Connections buttons. Their margin-left is at
+    the bottom, in MENUBAR EDGES. */
+ /* Aspecto de los botones de Connections. Su margin-left esta abajo
+    en MENUBAR EDGES. */
+ .widget-menubar button {
+   color: #ffffff;
+   background-color: rgba(0, 0, 0, 0.30);
+   background-image: none;
+   border: 2px solid #000000;
+   border-radius: 12px;
+   outline: none;
+   box-shadow: none;
+   min-width: 1px;
+   min-height: 10px;
+   margin: 0px;
+ }
+
+                            /*──────────────────────────╮
+                            |       BUTTON GRIDS       |
+                            |    REJILLAS DE BOTONES    |
+                            ╰──────────────────────────*/
+
+ /* @1337ernst  󰻞 : The side margins of ALL grid buttons come from one rule at
+    the bottom (ALIGN GRIDS), Here I only set vertical margins and the look. */
+ /* Los margenes laterales de TODOS los botones salen de una
+    sola regla abajo (ALIGN GRIDS). Aqui solo van los verticales y el aspecto. */
+ .widget-buttons-grid.weather flowboxchild,
+ .widget-buttons-grid.weather flowboxchild:hover,
+ .widget-buttons-grid.weather flowboxchild:focus,
+ .widget-buttons-grid.weather flowboxchild:selected,
+ .widget-buttons-grid.QuickActions flowboxchild,
+ .widget-buttons-grid.QuickActions flowboxchild:hover,
+ .widget-buttons-grid.QuickActions flowboxchild:focus,
+ .widget-buttons-grid.QuickActions flowboxchild:selected,
+ .widget-buttons-grid.Rice flowboxchild,
+ .widget-buttons-grid.Rice flowboxchild:hover,
+ .widget-buttons-grid.Rice flowboxchild:focus,
+ .widget-buttons-grid.Rice flowboxchild:selected {
+   background: none;
+   background-color: transparent;
+   border: none;
+   outline: none;
+   box-shadow: none;
+   transition: none;
+ }
+
+ /* @1337ernst  󰻞 : Quick Actions buttons. */
+ /* Botones de Quick Actions. */
+ .widget-buttons-grid.QuickActions flowboxchild button {
+   color: #ffffff;
+   background-color: rgba(0, 0, 0, 0.30);
+   border: 2px solid #000000;
+   border-radius: 12px;
+   outline: none;
+   box-shadow: none;
+   min-width: 39px;
+   min-height: 10px;
+   margin: 0px;
+   margin-top: 0px;
+ }
+
+ /* @1337ernst  󰻞 : Rice buttons. */
+ /* Botones de Rice. */
+ .widget-buttons-grid.Rice flowboxchild button {
+   color: #ffffff;
+   background-color: rgba(0, 0, 0, 0.30);
+   border: 2px solid #000000;
+   border-radius: 12px;
+   outline: none;
+   box-shadow: none;
+   min-width: 39px;
+   min-height: 10px;
+   margin-top: 0px;
+   margin-bottom: 0px;
+ }
+
+ .widget-buttons-grid.notification {
+   margin-top: -20px;
+ }
+
+ .widget-buttons-grid.notification flowboxchild button {
+   background-color: rgba(0, 0, 0, 0.30);
+   border: 2px solid #000000;
+   border-radius: 12px;
+   outline: none;
+   box-shadow: none;
+   min-width: 39px;
+   min-height: 35px;
+   margin: 0px;
+   padding: 0px;
+ }
+
+ /* @1337ernst  󰻞 : Icon size inside the grids. */
+ /* Tamaño del icono dentro de las rejillas. */
+ .widget-buttons-grid.QuickActions flowboxchild button label,
+ .widget-buttons-grid.Rice flowboxchild button label {
+   font-size: 22px;
+   margin: 0px;
+ }
+
+ .widget-buttons-grid.notifications flowboxchild button label {
+   font-size: 22px;
+ }
+
+                           /*──────────────────────────╮
+                           |           STATES         |
+                           |          ESTADOS          |
+                           ╰──────────────────────────*/
+
+ /* @1337ernst  󰻞 : Active (toggled on) look, menubar and grids. */
+ /* Aspecto activo (toggle on), menubar y rejillas. */
+ .widget-menubar togglebutton.active,
+ .widget-menubar togglebutton:checked,
+ .widget-menubar button.active,
+ .widget-menubar button:checked,
+ .widget-buttons-grid flowboxchild button.active,
+ .widget-buttons-grid flowboxchild button:checked {
+   background-color: #ffffff;
+   color: #000000;
+   border: 2px solid #ffffff;
+ }
+
+ .widget-menubar togglebutton.active label,
+ .widget-menubar togglebutton:checked label,
+ .widget-menubar button.active label,
+ .widget-menubar button:checked label,
+ .widget-buttons-grid flowboxchild button.active label,
+ .widget-buttons-grid flowboxchild button:checked label {
+   color: #000000;
+ }
+
+ /* @1337ernst  󰻞 : Hover goes last so it wins over the active look. */
+ /* Hover va al final para ganarle al aspecto activo. */
+ .widget-menubar togglebutton:hover,
+ .widget-menubar button:hover,
+ .widget-buttons-grid flowboxchild button:hover {
+   background-color: rgba(0, 0, 0, 0.30);
+   color: #ffffff;
+   border-color: #ffffff;
+ }
+ 
+ .widget-menubar togglebutton.active:hover,
+ .widget-menubar togglebutton:checked:hover,
+ .widget-menubar button.active:hover,
+ .widget-menubar button:checked:hover,
+ .widget-buttons-grid flowboxchild button.active:hover,
+ .widget-buttons-grid flowboxchild button:checked:hover {
+   background-color: #ffffff;
+   color: #000000;
+   border-color: #ffffff;
+ }
+
+ .widget-menubar togglebutton.active:hover label,
+ .widget-menubar togglebutton:checked:hover label,
+ .widget-menubar button.active:hover label,
+ .widget-menubar button:checked:hover label,
+ .widget-buttons-grid flowboxchild button.active:hover label,
+ .widget-buttons-grid flowboxchild button:checked:hover label {
+   color: #000000;
+ }
+
+                            /*──────────────────────────╮
+                            |       UNIFIED ROWS       |
+                            |     FILAS UNIFICADAS      |
+                            ╰──────────────────────────*/
+
+ /* BEGIN UNIFIED BUTTONS */
+ /* @1337ernst  󰻞 : The Connections and Notifications rows reuse
+    the same look as QuickActions / Rice. */
+ /* Las filas de Connections y Notifications usan el mismo
+    aspecto que QuickActions, Rice. */
+ .widget-buttons-grid.ConnActions flowboxchild,
+ .widget-buttons-grid.ConnActions flowboxchild:hover,
+ .widget-buttons-grid.ConnActions flowboxchild:focus,
+ .widget-buttons-grid.ConnActions flowboxchild:selected,
+ .widget-buttons-grid.NotifActions flowboxchild,
+ .widget-buttons-grid.NotifActions flowboxchild:hover,
+ .widget-buttons-grid.NotifActions flowboxchild:focus,
+ .widget-buttons-grid.NotifActions flowboxchild:selected {
+   background: none;
+   background-color: transparent;
+   border: none;
+   outline: none;
+   box-shadow: none;
+   transition: none;
+ }
+
+ .widget-buttons-grid.ConnActions flowboxchild button,
+ .widget-buttons-grid.NotifActions flowboxchild button {
+   color: #ffffff;
+   background-color: rgba(0, 0, 0, 0.30);
+   background-image: none;
+   border: 2px solid #000000;
+   border-radius: 12px;
+   outline: none;
+   box-shadow: none;
+   min-width: 39px;
+   min-height: 10px;
+   margin: 0px;
+ }
+
+ .widget-buttons-grid.ConnActions flowboxchild button label,
+ .widget-buttons-grid.NotifActions flowboxchild button label {
+   font-size: 22px;
+   margin: 0px;
+ }
+ /* END UNIFIED BUTTONS */
+
+ /* BEGIN UNIFIED STATES */
+ /* @1337ernst  󰻞 : Active and hover again, now for these two rows. */
+ /* Activo y hover otra vez, ahora para estas dos filas. */
+ .widget-buttons-grid.ConnActions flowboxchild button.active,
+ .widget-buttons-grid.ConnActions flowboxchild button:checked,
+ .widget-buttons-grid.NotifActions flowboxchild button.active,
+ .widget-buttons-grid.NotifActions flowboxchild button:checked {
+   background-color: #ffffff;
+   color: #000000;
+   border: 2px solid #ffffff;
+ }
+
+ .widget-buttons-grid.ConnActions flowboxchild button.active label,
+ .widget-buttons-grid.ConnActions flowboxchild button:checked label,
+ .widget-buttons-grid.NotifActions flowboxchild button.active label,
+ .widget-buttons-grid.NotifActions flowboxchild button:checked label {
+   color: #000000;
+ }
+
+ /* @1337ernst  󰻞 : Hover last again so it wins over active. */
+ /* Hover al final otra vez para ganarle al activo. */
+ .widget-buttons-grid.ConnActions flowboxchild button:hover,
+ .widget-buttons-grid.NotifActions flowboxchild button:hover {
+   background-color: rgba(0, 0, 0, 0.30);
+   border-color: #ffffff;
+ }
+
+ .widget-buttons-grid.ConnActions flowboxchild button.active:hover,
+ .widget-buttons-grid.ConnActions flowboxchild button:checked:hover,
+ .widget-buttons-grid.NotifActions flowboxchild button.active:hover,
+ .widget-buttons-grid.NotifActions flowboxchild button:checked:hover {
+   background-color: #ffffff;
+   color: #000000;
+   border-color:#ffffff;
+ }
+
+ .widget-buttons-grid.ConnActions flowboxchild button.active:hover label,
+ .widget-buttons-grid.ConnActions flowboxchild button:checked:hover label,
+ .widget-buttons-grid.NotifActions flowboxchild button.active:hover label,
+ .widget-buttons-grid.NotifActions flowboxchild button:checked:hover label {
+   color: #000000;
+ }
+ /* END UNIFIED STATES */
+
+ /* BEGIN NOTIF FIX */
+ .widget-buttons-grid.NotifActions flowboxchild button {
+   margin-top: 0px;
+ }
+ /* END NOTIF FIX */
+
+                            /*──────────────────────────╮
+                            |     FINAL ADJUSTMENTS    |
+                            |      AJUSTES FINALES      |
+                            ╰──────────────────────────*/
+
+ /* @1337ernst  󰻞 : This section goes last on purpose and overrides what is above,
+    If a change does nothing, look here first.*/
+ /* Esta seccion va al final a proposito y pisa lo de arriba,
+    Si un cambio no hace nada, mira aqui primero. */
+
+ /* BEGIN BUBBLES FIX */
+ .widget-buttons-grid.NotifActions {
+   margin-bottom: 1px;
+ }
+
+ /* @1337ernst  󰻞 : Lines up the panel bubbles with the button rows. */
+ /* Alinea las burbujas del panel con las filas de botones. */
+ .control-center .notification-content {
+   margin-right: -1px;
+   margin-left: -4px;
+ }
+ /* END BUBBLES FIX */
+
+ /* BEGIN ALIGN GRIDS */
+ .widget-buttons-grid.QuickActions,
+ .widget-buttons-grid.Rice,
+ .widget-buttons-grid.NotifActions {
+   margin-right: 25px;
+   margin-left: 20px;
+ }
+
+ /* @1337ernst  󰻞 : Global side margins and padding of every button in every grid
+    to move just one row, change that row's marging in the rule above. */
+ /* Global margins y padding laterales globales de cada rejilla
+    para mover solo una fila, cambia el margin de esa fila en la regla de arriba. */
+ .widget-buttons-grid flowboxchild:nth-child(n) button {
+   margin-left: 0px;
+   margin-right: 0px;
+   padding-left: 0px;
+   padding-right: 0px;
+ }
+ /* END ALIGN GRIDS */
+
+ /* BEGIN MENUBAR EDGES */
+ /* @1337ernst  󰻞 : Left and right edges of the Connections row. */
+ /* Bordes izquierdo y derecho de la fila Connections. */
+ .widget-menubar {
+   margin-right: 9px;
+   margin-left: 9px;
+ }
+
+ /* @1337ernst  󰻞 : Gap between the Connections buttons.
+    They sit left to right at their natural width,
+    so this gap decides where the last one ends. */
+ /* Espacio entre los botones de Connections,
+    Van de izquierda a derecha con su ancho natural,
+    asi que este espacio decide donde acaba el ultimo. */
+ .widget-menubar button {
+   margin-left: 6px;
+ }
+ /* END MENUBAR EDGES */

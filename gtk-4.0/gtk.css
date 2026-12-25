@@ -1,0 +1,125 @@
+                           /*───────────────────────────╮
+                           |         PALETTE           |
+                           |          PALETA            |
+                           ╰───────────────────────────*/
+
+/* @1337ernst  󰻞 : Palette. User-level GTK4 CSS (~/.config/gtk-4.0/gtk.css); change a value here and every rule below follows. */
+/* Paleta. CSS de usuario de GTK4 (~/.config/gtk-4.0/gtk.css); cambia un valor aqui y todas las reglas de abajo lo siguen. */
+@define-color ernst_bg #000000;
+@define-color ernst_fg #ffffff;
+@define-color ernst_accent #ffffff;
+@define-color ernst_accent_fg #000000;
+@define-color ernst_select #000000;
+@define-color ernst_track #000000;
+
+                           /*───────────────────────────╮
+                           |     LIBADWAITA COLORS     |
+                           |  COLORES DE  LIBADWAITA    |
+                           ╰───────────────────────────*/
+
+/* @1337ernst  󰻞 : libadwaita named colors (toplevel window, views, headerbar, dialogs, cards). These names are read by the toolkit, do not rename them. */
+/* Colores con nombre de libadwaita (ventana, vistas, barra de titulo, dialogos, tarjetas). El toolkit lee estos nombres, no los renombres. */
+@define-color window_bg_color @ernst_bg;
+@define-color window_fg_color @ernst_fg;
+@define-color view_bg_color @ernst_bg;
+@define-color view_fg_color @ernst_fg;
+@define-color headerbar_bg_color @ernst_bg;
+@define-color headerbar_fg_color @ernst_fg;
+@define-color headerbar_border_color @ernst_bg;
+@define-color headerbar_backdrop_color @ernst_bg;
+@define-color dialog_bg_color @ernst_bg;
+@define-color dialog_fg_color @ernst_fg;
+@define-color popover_bg_color @ernst_bg;
+@define-color popover_fg_color @ernst_fg;
+@define-color card_bg_color @ernst_bg;
+@define-color accent_bg_color @ernst_accent;
+@define-color accent_fg_color @ernst_accent_fg;
+
+                           /*───────────────────────────╮
+                           |          SIDEBAR          |
+                           |        BARRA LATERAL       |
+                           ╰───────────────────────────*/
+
+/* @1337ernst  󰻞 : Sidebar (places pane), also in the backdrop state (unfocused window). */
+/* Barra lateral (panel de lugares), tambien en estado backdrop (ventana sin foco). */
+@define-color sidebar_bg_color @ernst_bg;
+@define-color sidebar_fg_color @ernst_fg;
+@define-color sidebar_backdrop_color @ernst_bg;
+@define-color secondary_sidebar_bg_color @ernst_bg;
+@define-color secondary_sidebar_backdrop_color @ernst_bg;
+
+.navigation-sidebar,
+.sidebar {
+    background-color: @ernst_bg !important;
+}
+
+                           /*───────────────────────────╮
+                           |          POPOVERS         |
+                           |            MENUS           |
+                           ╰───────────────────────────*/
+
+/* @1337ernst  󰻞 : Popovers and context menus (right-click menu). */
+/* Popovers y menus contextuales (menu del clic derecho). */
+popover.background > contents,
+popover > contents {
+    background-color: @ernst_bg !important;
+    border-radius: 12px !important;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.8) !important;
+}
+
+                           /*───────────────────────────╮
+                           |          SELECTION        |
+                           |          SELECCION         |
+                           ╰───────────────────────────*/
+
+/* @1337ernst  󰻞 : Selected rows and text selection. Black on black hides the selected file; use rgba(255, 255, 255, 0.12) to see it. */
+/* Filas seleccionadas y seleccion de texto. Negro sobre negro oculta el archivo seleccionado; usa rgba(255, 255, 255, 0.12) para verlo. */
+selection,
+.view:selected,
+.navigation-sidebar row:selected {
+    background-color: @ernst_select !important;
+    color: @ernst_fg !important;
+    border-radius: 8px !important;
+}
+
+                           /*───────────────────────────╮
+                           |         SEPARATORS        |
+                           |         SEPARADORES        |
+                           ╰───────────────────────────*/
+
+/* @1337ernst  󰻞 : Separators (same color as the background, so they disappear). */
+/* Separadores (mismo color que el fondo, por eso desaparecen). */
+separator {
+    background-color: #1a1a1a;
+    min-height: 1px;
+}
+
+                           /*───────────────────────────╮
+                           |      OTHER GTK4 APPS      |
+                           |      OTRAS APPS GTK4       |
+                           ╰───────────────────────────*/
+
+/* @1337ernst  󰻞 : GTK4 apps without libadwaita (pavucontrol, etc.): selection colors, scales and progress bars. */
+/* Apps GTK4 sin libadwaita (pavucontrol, etc.): colores de seleccion, escalas y barras de progreso. */
+@define-color theme_selected_bg_color @ernst_accent;
+@define-color theme_selected_fg_color @ernst_accent_fg;
+@define-color accent_color @ernst_accent;
+
+scale trough highlight,
+progressbar progress,
+levelbar block.filled {
+    background-image: none;
+    background-color: @ernst_accent;
+}
+
+scale trough,
+progressbar trough {
+    background-image: none;
+    background-color: @ernst_track;
+}
+
+/* @1337ernst  󰻞 : Notebook widget (tabs): underline on the active tab. Nautilus itself does not use it. */
+/* Widget notebook (pestanas): subrayado en la pestana activa. Nautilus no lo usa. */
+notebook > header > tabs > tab:checked {
+    box-shadow: inset 0 -2px @ernst_accent;
+}

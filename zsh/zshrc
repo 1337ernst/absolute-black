@@ -1,0 +1,45 @@
+# ~/.zshrc · 1337ernst
+export CONFIG_PATH="$HOME/dev/config/dotfiles"
+
+# ── Environment ──────────────────────────────────────────
+export EDITOR="nvim"
+export SUDO_EDITOR="$EDITOR"
+export ELECTRON_OZONE_PLATFORM_HINT="wayland"
+typeset -U path PATH                      # no duplicate PATH entries
+path=("$HOME/.local/bin" $path)
+
+# ── History ──────────────────────────────────────────────
+HISTFILE="$HOME/.zsh_history"
+HISTSIZE=10000
+SAVEHIST=10000
+setopt SHARE_HISTORY HIST_IGNORE_DUPS HIST_IGNORE_SPACE HIST_REDUCE_BLANKS
+
+# ── Shell options ────────────────────────────────────────
+setopt AUTO_CD INTERACTIVE_COMMENTS
+bindkey -e                                # emacs keys: Ctrl+A, Ctrl+E, Ctrl+R...
+
+# ── Completion ───────────────────────────────────────────
+autoload -Uz compinit && compinit
+zstyle ':completion:*' menu select
+zstyle ':completion:*' matcher-list 'm:{a-z}={A-Z}'   # case-insensitive
+
+# ── Up/Down arrows search history by what you typed ──────
+autoload -Uz up-line-or-beginning-search down-line-or-beginning-search
+zle -N up-line-or-beginning-search
+zle -N down-line-or-beginning-search
+bindkey '^[[A' up-line-or-beginning-search
+bindkey '^[OA' up-line-or-beginning-search
+bindkey '^[[B' down-line-or-beginning-search
+bindkey '^[OB' down-line-or-beginning-search
+
+# ── Aliases ──────────────────────────────────────────────
+[[ -f "$CONFIG_PATH/zsh/zshrc.alias" ]] && source "$CONFIG_PATH/zsh/zshrc.alias"
+
+# ── Prompt ───────────────────────────────────────────────
+command -v starship >/dev/null && eval "$(starship init zsh)"
+
+# ── Plugins (keep last) ──────────────────────────────────
+for plugin in zsh-autosuggestions zsh-syntax-highlighting; do
+  [[ -f /usr/share/zsh/plugins/$plugin/$plugin.zsh ]] && source /usr/share/zsh/plugins/$plugin/$plugin.zsh
+done
+unset plugin

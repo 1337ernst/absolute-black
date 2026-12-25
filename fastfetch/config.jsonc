@@ -1,0 +1,48 @@
+{
+/*
+                           ╭────────────────────────────╮
+                           │    󰣇 FASTFETCH CONFIG      │
+                           │    CONFIG DE FASTFETCH     │
+                           ╰────────────────────────────╯
+*/
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+
+  "modules": [
+    
+/* @1337ernst  󰻞 : Who and what you're running. */
+/* Quien eres y que sistema usas. */
+  "title",
+  "separator",
+  "os",
+  { "type": "host", "format": "{name}" },
+  "kernel",
+  //"uptime",
+    
+/* @1337ernst  󰻞 : Screen and Desktop. */
+/* Pantalla y escritorio. */
+  { "type": "display", "format": "{width}×{height} @ {refresh-rate} Hz" },
+  "de",
+  "wm",
+  "wmtheme",
+
+/* @1337ernst  󰻞 : Look and feel. The sed just cleans the output. */
+/* Apariencia. El sed solo limpia el texto. */
+  { "type": "command", "key": "Theme", "text": "fastfetch --config none -s theme -l none --pipe | sed 's/^[^:]*: //; s/ \\[.*//'" },
+  { "type": "command", "key": "Icons", "text": "fastfetch --config none -s icons -l none --pipe | sed 's/^[^:]*: //; s/ \\[.*//'" },
+  { "type": "command", "key": "Font",  "text": "fastfetch --config none -s font -l none --pipe | sed 's/^[^:]*: //; s/ \\[.*//'" },
+  "terminal",
+    
+/* @1337ernst  󰻞 : The machine itself. */
+/* La maquina en si. */
+  "cpu",
+  { "type": "gpu", "hideType": "integrated", "format": "{vendor} {name}" },
+  { "type": "gpu", "hideType": "discrete",   "format": "{vendor} {name} [Integrated]" },
+  { "type": "memory", "format": "{used} / {total}" },
+  { "type": "disk", "format": "{size-used} / {size-total} - {filesystem}" },
+    
+/* @1337ernst  󰻞 : Color block at the bottom. */
+/* Bloques de color al final. */
+  "break",
+  { "type": "colors", "symbol": "block", "paddingLeft": 0 }
+  ]
+}

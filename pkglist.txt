@@ -1,0 +1,66 @@
+# Official Arch packages the rice needs. install.sh reads this list.
+# Paquetes oficiales de Arch que necesita el rice. install.sh lee esta lista.
+
+# Desktop / Escritorio
+hyprland
+hyprpaper
+hypridle
+hyprlock
+hyprsunset
+xdg-desktop-portal-hyprland
+waybar
+swaync
+wofi
+nwg-look
+papirus-icon-theme
+gsettings-desktop-schemas
+nautilus
+
+# Terminal
+kitty
+zsh
+zsh-autosuggestions
+zsh-syntax-highlighting
+starship
+neovim
+btop
+fastfetch
+cava
+calcurse
+
+# Audio and video / Audio y video
+pipewire
+pipewire-pulse
+wireplumber
+libpulse
+pavucontrol
+playerctl
+mpv
+yt-dlp
+
+# Network and Bluetooth / Red y Bluetooth
+networkmanager
+bluez
+bluez-utils
+
+# Tools used by the scripts / Herramientas que usan los scripts
+git
+curl
+jq
+grim
+slurp
+wl-clipboard
+wtype
+libnotify
+brightnessctl
+ripgrep
+gtk3
+python
+python-gobject
+pacman-contrib
+
+# Fonts / Fuentes
+ttf-firacode-nerd
+ttf-hack-nerd
+ttf-iosevka-nerd
+ttf-opensans

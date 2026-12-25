@@ -1,0 +1,211 @@
+{
+  "transition-time": 200,
+  "hide-on-clear": false,
+  "hide-on-action": true,
+  "$schema": "/etc/xdg/swaync/configSchema.json",
+  "positionX": "center",
+  "positionY": "top",
+  "control-center-positionX": "right",
+  "control-center-positionY": "top",
+  "notification-window-width": 400,
+  "notification-grouping": false,
+  "control-center-margin-top": 5,
+  "control-center-margin-bottom": 5,
+  "control-center-margin-right": 5,
+  "control-center-width": 400,
+  "control-center-height": 973,
+  "fit-to-screen": true,
+  "layer": "overlay",
+  "cssPriority": "user",
+  "timeout": 5,
+  "timeout-low": 5,
+  "timeout-critical": 5,
+  "scripts": {
+    "notification-sound": {
+      "exec": "~/dev/config/dotfiles/swaync/scripts/notify-sound.sh",
+      "run-on": "receive"
+    },
+    "focus-app": {
+      "exec": "~/dev/config/dotfiles/swaync/scripts/focus-app.sh",
+      "run-on": "receive"
+    }
+  },
+  "widgets": [
+    "label#Dashboard",
+    "label#weather",
+    "label#weatherdesc",
+    "label#weatherdays",
+    "label#weathericons",
+    "buttons-grid#weather",
+    "label#connections",
+    "menubar#connections",
+    "label#QuickActions",
+    "buttons-grid#QuickActions",
+    "label#Rice",
+    "buttons-grid#Rice",
+    "label#notifications",
+    "buttons-grid#NotifActions",
+    "notifications"
+  ],
+
+  "widget-config": {
+    "label#Dashboard": {
+      "text": "Dashboard"
+    },
+    "label#weather": {
+      "position": "Center",
+      "text": "󰖖 31°C"
+    },
+    "label#weatherdesc": {
+      "text": "Patchy rain nearby - Penonome"
+    },
+    "label#weatherdays": {
+      "text": "Today      Saturday   Sunday"
+    },
+    "label#weathericons": {
+      "text": "󰖖 31/25    󰖗 30/25    󰖖 31/24"
+    },
+    "buttons-grid#weather": {
+      "actions": [
+        {
+          "label": "View forecast",
+          "command": "~/.config/swaync/scripts/weather-popup.sh"
+        }
+      ]
+    },
+    "label#connections": {
+      "text": "Connections"
+    },
+    "menubar#connections": {
+      "buttons#connections-quick": {
+        "position": "left",
+        "actions": [
+          {
+            "label": " 󰈀 ",
+            "type": "toggle",
+            "active": false,
+            "command": "~/dev/config/dotfiles/swaync/scripts/swaync-lan.sh toggle",
+            "update-command": "~/dev/config/dotfiles/swaync/scripts/swaync-lan.sh status"
+          },
+          {
+            "label": " 󰖩 ",
+            "type": "toggle",
+            "active": false,
+            "command": "~/dev/config/dotfiles/swaync/scripts/swaync-wifi.sh toggle",
+            "update-command": "~/dev/config/dotfiles/swaync/scripts/swaync-wifi.sh status"
+          },
+          {
+            "label": " 󰂯 ",
+            "type": "toggle",
+            "active": false,
+            "command": "~/dev/config/dotfiles/swaync/scripts/swaync-bt.sh toggle",
+            "update-command": "~/dev/config/dotfiles/swaync/scripts/swaync-bt.sh status"
+          }
+        ]
+      },
+      "menu#connections-settings": {
+        "label": " 󰅀 ",
+        "position": "left",
+        "actions": [
+          {
+            "label": "󰈀 LAN Manage",
+            "command": "swaync-client -cp && ~/dev/config/dotfiles/swaync/scripts/lan-menu.sh"
+          },
+          {
+            "label": "󰖩 WiFi Manage",
+            "command": "swaync-client -cp && ~/dev/config/dotfiles/swaync/scripts/wifi-menu.sh"
+          },
+          {
+            "label": "󰂯 Bluetooth Manage",
+            "command": "swaync-client -cp && ~/dev/config/dotfiles/swaync/scripts/bluetooth-menu.sh"
+          }
+        ]
+      }
+    },
+    "label#QuickActions": {
+      "text": "Quick Actions"
+    },
+    "buttons-grid#QuickActions": {
+      "buttons-per-row": 4,
+      "actions": [
+        {
+          "label": "󰓅",
+          "type": "normal",
+          "command": "kitty --class btop-popup -e btop"
+        },
+        {
+          "label": "󰈉",
+          "type": "normal",
+          "command": "~/dev/config/dotfiles/swaync/scripts/zen-toggle.sh"
+        },
+        {
+        "label": "󰄄",
+        "type": "normal",
+        "command": "swaync-client -cp && sleep 0.5 && ~/dev/config/dotfiles/hypr/scripts/screenshot.sh region"
+        },
+        {
+          "label": "󰗃",
+          "type": "normal",
+          "command": "swaync-client -cp && kitty --class ytdl-popup --hold -e bash -c 'echo Paste the video link and press Enter; read u; yt-dlp -f bv -S res,fps -P $HOME/Videos/wallpapers -- $u'"
+        }
+      ]
+    },
+    "label#Rice": {
+      "text": "Rice"
+    },
+    "buttons-grid#Rice": {
+      "buttons-per-row": 4,
+      "actions": [
+        {
+          "label": "󰣇",
+          "command": "kitty --class fastfetch-popup -o remember_window_size=no -o scrollback_lines=0 -o scrollbar=never -o initial_window_width=950 -o initial_window_height=530 -e ~/dev/config/dotfiles/fastfetch/scripts/fastfetch-popup.sh"
+        },
+        {
+          "label": "󰢶",
+          "command": "kitty --class cava-popup --hold cava"
+        },
+        {
+          "label": "󰘨",
+          "command": "kitty --class unimatrix-popup --hold unimatrix -a -n -s 99 -c white -u \"01\""
+        },
+        {
+          "label": "󰟕",
+          "type": "normal",
+          "command": "kitty --class lavat-popup -o font_size=8 lavat -c white -k white -R 1"
+        }
+      ]
+    },
+    "label#notifications": {
+      "text": "Notifications"
+    },
+    "buttons-grid#NotifActions": {
+      "buttons-per-row": 4,
+      "actions": [
+        {
+          "label": "",
+          "type": "toggle",
+          "active": false,
+          "command": "swaync-client -d",
+          "update-command": "swaync-client -D"
+        },
+        {
+          "label": "󰖁",
+          "type": "toggle",
+          "active": false,
+          "command": "~/dev/config/dotfiles/swaync/scripts/toggle-sound.sh",
+          "update-command": "bash -c '[ -f ~/.cache/swaync-mute ] && echo true || echo false'"
+        },
+        {
+          "label": "",
+          "type": "normal",
+          "command": "swaync-client -C"
+        },
+        {
+          "label": "󰸗",
+          "type": "normal",
+          "command": "kitty --config $HOME/.config/kitty/calcurse.conf -e calcurse"
+        }
+      ]
+    }
+  }
+}

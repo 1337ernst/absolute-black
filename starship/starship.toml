@@ -1,0 +1,44 @@
+# @1337ernst  󰻞 : This is the prompt I use for KITTY.
+# Este el promPt que uso para KITTY. ╭─usuariot@hostname~
+#                                    ╰─󰣇 
+#                               ╭──────────────────╮
+#                               |      FORMAT     |
+#                               |      FORMATO     |
+#                               ╰──────────────────╯
+
+format = """
+[ ╭─](fg:#757575)$username[@](fg:#757575 bold)$hostname
+[ ╰─](fg:#757575)[󰣇 ](fg:#ffffff)$character"""
+
+#                               ╭──────────────────╮
+#                               |     USERNAME    |
+#                               |      USUARIO     |
+#                               ╰──────────────────╯
+
+[username]
+style_user = "fg:#ffffff bold"
+style_root = "fg:#ffffff bold"
+format = '[$user]($style)'
+show_always = true
+disabled = false
+
+#                               ╭──────────────────╮
+#                               |     HOSTNAME    |
+#                               |  NOMBRE DEL PC   |
+#                               ╰──────────────────╯
+
+[hostname]
+ssh_only = false
+format = '[$hostname~]($style)'
+style = "fg:#ffffff bold"
+disabled = false
+
+#                               ╭──────────────────╮
+#                               |    CHARACTER    |
+#                               |     CARACTER     |
+#                               ╰──────────────────╯
+
+[character]
+disabled = true
+success_symbol = "[\\$](fg:#757575)"
+error_symbol = "[\\$](fg:#ff0000)"

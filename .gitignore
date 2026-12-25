@@ -1,0 +1,22 @@
+# Backup and temp files
+*.bak
+*.gray
+__pycache__/
+*.pyc
+
+# Large video wallpapers
+*.mp4
+*.webm
+*.mkv
+*.mov
+
+.~lock.*
+
+
+# Personal
+/bin/
+/firefox/
+/hypr/monitors.lua
+/hypr/workspaces.lua
+/wireplumber/
+/git/
